@@ -1,0 +1,32 @@
+[submodule "upstream/R1-7A"]
+	path = upstream/R1-7A
+	url = https://github.com/unitreerobotics/R1-7A
+	branch = main
+[submodule "upstream/unitree_rl_mjlab"]
+	path = upstream/unitree_rl_mjlab
+	url = https://github.com/unitreerobotics/unitree_rl_mjlab
+	branch = main
+[submodule "upstream/unitree_mujoco"]
+	path = upstream/unitree_mujoco
+	url = https://github.com/unitreerobotics/unitree_mujoco
+	branch = main
+[submodule "upstream/unitree_sim_isaaclab"]
+	path = upstream/unitree_sim_isaaclab
+	url = https://github.com/unitreerobotics/unitree_sim_isaaclab
+	branch = main
+[submodule "upstream/unitree_ros"]
+	path = upstream/unitree_ros
+	url = https://github.com/unitreerobotics/unitree_ros
+	branch = master
+[submodule "upstream/xr_teleoperate"]
+	path = upstream/xr_teleoperate
+	url = https://github.com/unitreerobotics/xr_teleoperate
+	branch = main
+[submodule "upstream/uni_calib"]
+	path = upstream/uni_calib
+	url = https://github.com/unitreerobotics/uni_calib
+	branch = main
+[submodule "upstream/unitree_robotskills"]
+	path = upstream/unitree_robotskills
+	url = https://github.com/unitreerobotics/unitree_robotskills
+	branch = main
